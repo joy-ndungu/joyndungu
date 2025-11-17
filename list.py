@@ -1,0 +1,3 @@
+fruits = ["apple", "banana", "mango"]
+for item in fruits:
+ print(item)
